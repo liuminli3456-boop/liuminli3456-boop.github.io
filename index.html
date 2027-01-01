@@ -471,6 +471,8 @@
   .album-links a:hover .album-name{color:var(--red)}
   .album-meta{display:block;margin-top:6px;font-size:.88rem;color:var(--ink-3);letter-spacing:.04em}
   .album-meta b{color:var(--ink-2);font-weight:700}
+  .album-links a.album-wide{grid-column:1/-1;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+  .album-wide .album-meta{margin-top:0}
   .recent-label{font-size:.85rem;letter-spacing:.26em;color:var(--ink-3);
     font-weight:500;margin:0 0 4px}
   @media(max-width:700px){
@@ -1064,15 +1066,16 @@
       <div class="sub-head">
         <p class="kicker">文章</p>
         <h3>文章，按合集找</h3>
-        <p>首发于微信公众号「穗米粒聊用人与管理」，每周一、三、五定时发出。文章已按六类整理成合集，点开一类，整类连着读。</p>
+        <p>首发于微信公众号「穗米粒聊用人与管理」，每周一、三、五定时发出。文章已按七类整理成合集，点开一类，整类连着读。</p>
       </div>
       <nav class="album-links" aria-label="公众号文章合集">
-        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852273937944526849" target="_blank" rel="noopener noreferrer"><span class="album-name">用人</span><span class="album-meta"><b>15 篇</b> · 招人、留人、离职 <span aria-hidden="true">↗</span></span></a>
-        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852275546476888064" target="_blank" rel="noopener noreferrer"><span class="album-name">管理</span><span class="album-meta"><b>22 篇</b> · 岗位、职责、流程 <span aria-hidden="true">↗</span></span></a>
-        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852276507693924355" target="_blank" rel="noopener noreferrer"><span class="album-name">复盘</span><span class="album-meta"><b>5 篇</b> · 年终、总结、数据 <span aria-hidden="true">↗</span></span></a>
-        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852277546606247937" target="_blank" rel="noopener noreferrer"><span class="album-name">经营</span><span class="album-meta"><b>6 篇</b> · 编制、成本、目标 <span aria-hidden="true">↗</span></span></a>
-        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852277942682763267" target="_blank" rel="noopener noreferrer"><span class="album-name">项目</span><span class="album-meta"><b>1 篇</b> · 陪跑、落地、案例 <span aria-hidden="true">↗</span></span></a>
-        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852286842609975298" target="_blank" rel="noopener noreferrer"><span class="album-name">领导力</span><span class="album-meta"><b>1 篇</b> · 老板自己的言行 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852273937944526849" target="_blank" rel="noopener noreferrer"><span class="album-name">用人</span><span class="album-meta"><b>18 篇</b> · 招人、留人、离职 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852275546476888064" target="_blank" rel="noopener noreferrer"><span class="album-name">管理</span><span class="album-meta"><b>38 篇</b> · 岗位、职责、流程 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852276507693924355" target="_blank" rel="noopener noreferrer"><span class="album-name">复盘</span><span class="album-meta"><b>7 篇</b> · 年终、总结、数据 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852277546606247937" target="_blank" rel="noopener noreferrer"><span class="album-name">经营</span><span class="album-meta"><b>9 篇</b> · 编制、成本、目标 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852277942682763267" target="_blank" rel="noopener noreferrer"><span class="album-name">项目</span><span class="album-meta"><b>2 篇</b> · 陪跑、落地、案例 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852286842609975298" target="_blank" rel="noopener noreferrer"><span class="album-name">领导力</span><span class="album-meta"><b>3 篇</b> · 老板自己的言行 <span aria-hidden="true">↗</span></span></a>
+        <a class="album-wide" href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=4852332514084241408" target="_blank" rel="noopener noreferrer"><span class="album-name">个人成长</span><span class="album-meta"><b>8 篇</b> · 读书、习惯、长期坚持 <span aria-hidden="true">↗</span></span></a>
       </nav>
       <p class="recent-label">最近文章</p>
       <div id="article-list">
